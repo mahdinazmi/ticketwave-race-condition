@@ -1,0 +1,31 @@
+{
+  "name": "ticketwave-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TicketWave — Phase 4 queue fallback (BullMQ)",
+  "scripts": {
+    "dev": "tsx watch src/main.ts",
+    "build": "tsc",
+    "start": "node dist/main.js",
+    "seed": "tsx src/scripts/seed.ts",
+    "pressure": "tsx src/scripts/pressure.ts"
+  },
+  "dependencies": {
+    "bullmq": "^6.1.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.22.2",
+    "ioredis": "^6.0.0",
+    "mongoose": "^8.9.3",
+    "redlock": "^5.0.0-beta.2"
+  },
+  "devDependencies": {
+    "@types/autocannon": "^7.12.7",
+    "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.10.5",
+    "autocannon": "^8.0.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.9.3"
+  }
+}

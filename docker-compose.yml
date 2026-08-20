@@ -1,0 +1,18 @@
+services:
+  mongo:
+    image: mongo:7
+    ports:
+      - "27017:27017"
+    volumes:
+      - tw_mongo:/data/db
+
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+    volumes:
+      - tw_redis:/data    
+
+volumes:
+  tw_mongo:
+  tw_redis:
