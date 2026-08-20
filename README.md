@@ -30,16 +30,6 @@ Companion backend for the race-condition deep dive — from naive oversell to Re
   />
 </a>
 
-<br />
-
-<sub>
-  GitHub READMEs can’t embed a YouTube player — click the poster to open the video on YouTube.
-</sub>
-
-<br />
-
-**[youtube.com/watch?v=NUX9ARHjgN8](https://www.youtube.com/watch?v=NUX9ARHjgN8)**
-
 </div>
 
 > Same story in code: naive purchase, prove the race with autocannon, fix with a distributed lock, then queue buyers instead of rejecting them.
